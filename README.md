@@ -1,3 +1,9 @@
+> Originally developed during SALT PGP and owned by SALT.
+> 
+> This repository is a full mirror with preserved Git history.
+> 
+> 🔗 [pp-amanda](https://github.com/salt-community/pp-amanda)
+
 # Quick-R
 
 *"A cloud-based multiplayer reaction game — built end-to-end with real production concepts."*
